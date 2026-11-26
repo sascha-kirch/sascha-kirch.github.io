@@ -1,3 +1,28 @@
+- title: "AnyCam4D: Ray-Based 4D Gaussian Rendering for Arbitrary Camera Models"
+  authors:
+    - name: Sascha Kirch
+      orcid: 0000-0002-5578-7555
+    - name: Rafael Pagés
+      orcid: 0000-0002-5691-9580
+    - name: Jan Ondřej
+      orcid: 0000-0002-5409-1521
+    - name: Clara Pérez-Molina
+      orcid: 0000-0001-8260-4155
+    - name: Sergio Martín
+      orcid: 0000-0002-4118-0234
+  year: 2026
+  journal: false
+  tags:
+    - tag: arXiv
+      link: https://arxiv.org/abs/2611.34223
+    - tag: Project Page
+      link: https://sascha-kirch.github.io/anycam4d/
+    - tag: GitHub
+      link: https://github.com/sascha-kirch/anycam4d
+    - tag: Dataset
+      link: https://huggingface.co/datasets/sascha-kirch/dynopsis
+  description: >
+    Trains native 4D Gaussians directly on wide-angle and fisheye footage by ray-based rasterization, instead of undistorting it to a pinhole first. A stable square root of the 4D covariance makes this possible, and trained models render through other cameras, with rolling shutter, depth of field or chromatic aberration.
 - title: "SambaMixer: State of Health Prediction of Li-ion Batteries using Mamba State Space Models"
   authors:
     - name: José Ignacio Olalde-Verano
