@@ -296,17 +296,8 @@ body.cv-page .hero-body > .container.is-max-desktop { max-width: 960px; }
 	margin: 2rem 0;
 }
 
-.expertise-area {
-	padding: 0.75rem 0;
-	border-left: 2px solid transparent;
-	padding-left: 0;
-	transition: border-color 0.2s ease, padding-left 0.2s ease;
-}
-
-.expertise-area:hover {
-	border-left-color: #1F4E79;
-	padding-left: 0.75rem;
-}
+// Not clickable, so no hover effect
+.expertise-area { padding: 0.75rem 0; }
 
 .landing-nav {
 	display: flex;
