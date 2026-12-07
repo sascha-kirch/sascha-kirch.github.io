@@ -1,31 +1,12 @@
-<div class="columns is-full is-multiline">
-    {% for item in site.data.cv.organizations_and_societies %}
-    <div class="column is-half">
-        <div class="box">
-            <!-- First line with university icon and name -->
-            <div class="columns is-full is-mobile is-vcentered">
-                <div class="column is-narrow has-text-centered">
-                    <figure class="image is-48x48 is-centered is-inline-block mx-0">
-                        <img class="is-rounded" src="{{site.baseurl}}/assets/images/{{item.logo}}">
-                    </figure>
-                </div>
-                <div class="column">
-                    <div class="columns is-full is-multiline">
-                        <div class="column pb-0 pt-0">
-                            <div><em><b>{{item.name}}</b></em></div>
-                        </div>
-                        <div class="column is-narrow pt-0 pb-0">
-                            <b>{{item.start_date}} - {{item.end_date}}</b>
-                        </div>
-                        {% if item.description != false %}
-                        <div class="column is-full pt-0 pb-4">
-                            {{item.description}}
-                        </div>
-                        {% endif %}
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    {% endfor %}
-</div>
+<ul class="flat-list">
+	{% for item in site.data.cv.organizations_and_societies %}
+	<li class="flat-row">
+		<img class="flat-logo" src="{{site.baseurl}}/assets/images/{{item.logo}}" alt="">
+		<div class="flat-main">
+			<span class="flat-title">{{ item.name }}</span>
+			{% if item.description != false %}<span class="flat-meta">{{ item.description }}</span>{% endif %}
+		</div>
+		<span class="flat-date">{{ item.start_date }} – {{ item.end_date }}</span>
+	</li>
+	{% endfor %}
+</ul>

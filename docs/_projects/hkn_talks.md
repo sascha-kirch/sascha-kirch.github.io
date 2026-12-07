@@ -1,6 +1,6 @@
 ---
 title: IEEE HKN Talks
-order: 7
+order: 3
 image: hkn_talks_banner.png
 hidden: false
 ---

@@ -2,7 +2,8 @@
 title: DeepSaki TensorFlow Add-On
 order: 6
 image: deepsaki.png
-hidden: false
+hidden: true
+published: false
 ---
 
 [DeepSaki](https://sascha-kirch.github.io/DeepSaki/latest/) is an add-on to [TensorFlow](https://github.com/tensorflow/tensorflow). It provides a variaty of custom classes ranging from activation functions to entire models, helper functions to facilitate connectiong to your compute HW and many more!

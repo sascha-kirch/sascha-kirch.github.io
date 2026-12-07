@@ -1,38 +1,23 @@
 ---
 layout: page
-title: Friend Links
+title: Articles
 permalink: /blog_friend_links
 nav_id: nav_blog
 ---
 {% assign medium_data = site.data.medium_blog %}
 
- <p>Thanks for stopping by 👋<br>
-  Here you’ll find a curated collection of my Medium articles — shared through friend links so you can read them without a paywall.</p>
+<p class="flat-note">Free-access links to my articles on Medium, published in Towards Data Science and AI Advances. Grouped by topic; series in reading order.</p>
 
-  <p>If you enjoy the content and want to support my work, a few small actions go a long way:</p>
+{% for group in medium_data.groups %}
+<h2>{{ group }}</h2>
+<ul class="flat-list">
+	{% for item in medium_data.friend_links %}{% if item.group == group %}
+	<li class="article-row">
+		<a class="article-title" href="{{ item.link }}" target="_blank" rel="noopener">{{ item.title }}</a>
+		{% if item.subtitle %}<span class="article-sub">{{ item.subtitle }}</span>{% endif %}
+	</li>
+	{% endif %}{% endfor %}
+</ul>
+{% endfor %}
 
-  <ul>
-    <li>👍 Leave a like or highlight sections you find useful</li>
-    <li>💬 Share your thoughts or questions in the comments</li>
-    <li>🔖 Bookmark articles you want to revisit</li>
-    <li>👤 Follow me on Medium to stay updated</li>
-    <li>📖 Spend a moment reading — thoughtful engagement helps the work reach more people</li>
-    <li>🔗 Share articles with friends or colleagues who might find them helpful</li>
-  </ul>
-
-  <p>Your support helps me continue creating deep, practical content on machine learning, computer vision, and efficient engineering.</p>
-
-<h2>Articles</h2>
-
-<div>
-    <ul>
-        {% for item in medium_data.friend_links %}
-        <li>
-            <span style="margin-bottom: 5px"><b>{{ item.title }}</b></span>
-            <span><a href="{{ item.link }}" target="_blank"><small><i class="fa fa-link"
-                            aria-hidden="true"></i></small></a>
-            </span>
-        </li>
-        {% endfor %}
-    </ul>
-</div>
+<p class="flat-note mt-5">Follow on <a href="{{ medium_data.profile }}" target="_blank" rel="noopener">Medium</a> for new articles.</p>

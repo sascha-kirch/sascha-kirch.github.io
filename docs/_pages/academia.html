@@ -16,16 +16,6 @@ nav_id: nav_academia
 		</div>
 	</nav> -->
 
-<h2 id="memberships">Memberships & Recognition</h2>
-
-<div class="columns is-multiline">
-{% for item in site.data.memberships %}
-  {% include membership-item.html %}
-{% endfor %}
-</div>
-
-<hr class="section-divider mt-6 mb-5">
-
 <h2 id="publications">Publications</h2>
 
 {% assign publications = site.data.publications | sort: 'year' | reverse %}
@@ -33,11 +23,23 @@ nav_id: nav_academia
   {% include publication-item.html %}
 {% endfor %}
 
-<hr class="section-divider mt-6 mb-6">
+<hr class="section-divider mt-6 mb-5">
 
 <h2 id="peer-reviews">Peer Reviews</h2>
 
-{% assign reviews = site.data.reviews | sort: 'year' | reverse %}
+<p class="flat-note">Reviewer for the journals below. Years link to the verified review record where available.</p>
+<ul class="flat-list">
 {% for item in site.data.reviews %}
   {% include review-item.html %}
 {% endfor %}
+</ul>
+
+<hr class="section-divider mt-6 mb-5">
+
+<h2 id="memberships">Memberships</h2>
+
+<ul class="flat-list">
+{% for item in site.data.memberships %}
+  {% include membership-item.html %}
+{% endfor %}
+</ul>

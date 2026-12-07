@@ -1,6 +1,6 @@
 ---
 title: Free View Point Video (FVV)
-order: 9
+order: 8
 image: fvv.png
 hidden: false
 ---

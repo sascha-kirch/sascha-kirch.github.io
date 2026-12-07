@@ -8,12 +8,10 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Sascha Kirch
-email: skirch1@alumno.uned.es
 description: Personal website and portfolio of Sascha Kirch
 domain: sascha-kirch.github.io
 baseurl: ""
 url: https://sascha-kirch.github.io
-twitter_username: sascha_kirch
 github_username: sascha-kirch
 mode: bright #bright or dark (in development)
 

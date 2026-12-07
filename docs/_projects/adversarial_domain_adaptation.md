@@ -1,6 +1,6 @@
 ---
 title: Adversarial Domain Adaptation of Synthetic 3D Data to Train a Volumetric Video Generator Model
-order: 2
+order: 6
 image: vologan_domain_adaptation_1.png
 hidden: false
 ---

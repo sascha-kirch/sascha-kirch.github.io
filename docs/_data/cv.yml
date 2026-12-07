@@ -8,18 +8,16 @@ professional_experience:
         start_date: Dec 2022
         end_date: Present
         description: >
-            <p>Deep learning engineer for autonomous driving perception systems, focusing on multi-sensor fusion, foundation model optimization, and hybrid approaches combining classical computer vision with modern deep learning techniques. Develop and optimize production-scale 360° ground truth system processing high-volume sensor data from test vehicle fleets to evaluate and train autonomous driving products.</p>
+            <p>Go-to engineer for architecture, perception and performance in a 10-person team building Bosch's 360° offline ground-truth system. Data from up to 10 cameras, 5 LiDARs, 5 radars, GNSS and IMU runs through ~30 classical and deep learning stages (calibration, time synchronization, detection, segmentation, tracking, LiDAR SLAM, lane estimation) and comes out as 3D labels to train and validate perception. Mentor engineers; part of hiring decisions.</p>
 
             <ul>
-              <li> Transformed early-stage system to production deployment, achieving significant accuracy improvements and performance gains through systematic optimization across classical and deep learning pipeline modules</li>
+              <li><b>Research to production.</b> I read papers, build prototypes, test them against our use case and make what works run in production, always weighing our use case, constraints and stakeholders. Selected examples: open-source foundation and open-vocabulary models made up to 8x faster and able to run on cheaper GPUs; multi-sensor fusion models from research adapted to new sensor setups; Gaussian splatting prototyped for dynamic driving scenes.</li>
 
-              <li> Provide technical guidance for team of engineers on architecture decisions, model selection, and deployment strategies</li>
+              <li><b>New capabilities.</b> Selected examples: graph-based lane assignment; closing lane gaps using tracked objects and the ego trajectory; improved 2D line detection.</li>
 
-              <li> Evaluate and integrate state-of-the-art foundation models with focus on memory optimization, inference speed, and production requirements</li>
+              <li><b>System-level optimization.</b> 10–15x faster end to end, with seven-figure savings: an 8 h recording now takes under 2 h instead of 20–30 h. Selected measures: critical-path analysis, compute and I/O budgets on a shared cluster, stage priorities and dynamic GPU/CPU assignment, streaming I/O, prefetching and producer/consumer pipelines, fault-tolerant orchestration.</li>
 
-              <li> Research and prototype novel approaches for enhancing ground truth system performance, adding new capabilities that enable new products and support additional stakeholders</li>
-
-              <li> Contribute technical expertise across object detection, sensor fusion, and scene understanding projects beyond core ground truth development</li>
+              <li><b>Stage-level optimization.</b> Selected techniques: custom CUDA kernels and TensorRT plugins; fewer host–device synchronizations; data-oriented design (contiguous memory, fewer copies and allocations, cache-friendly layouts, compact data types); vectorization and JIT compilation; spatial data structures for 3D data; moving work back to the CPU where a GPU kernel does not pay off.</li>
             </ul>
 
       - position: BEO Expert - Multi-Modal Generative Deep Learning and Deep Learning Based Sensor Perception
@@ -28,82 +26,40 @@ professional_experience:
         start_date: Apr 2023
         end_date: Present
         description: >
-            <p>Certified BEO Expert (Bosch Expert Organization) through peer nomination — a highly selective distinction awarded to engineers with recognized deep expertise. Provide cross-divisional consulting on advanced AI topics including foundation model optimization, multi-modal architectures, generative models, computer vision, and deep learning techniques for perception systems.</p>
+            <p>Member of the Bosch Expert Organization (BEO) by peer nomination. Consulted across divisions on deep learning for perception, foundation models and generative models.</p>
 
-      - position: Technical Project Lead for Automotive Radar
+      - position: Technical Project Lead, Radar Electronics
         employment_type: Full-Time
         location: Leonberg, Germany
         start_date: Jan 2019
-        end_date: Oct 2022
+        end_date: Nov 2022
         description: >
-            <p>Led technical development of automotive radar electronics deployed globally across multiple platform generations. Managed international teams of 6-18 engineers coordinating design, validation, and integration workstreams. Served as primary technical interface with customers and suppliers.</p>
+            <p>Platform electronics for radar sensors across four generations (Gen5, 5.1, 6 and 7; 100M+ vehicles). Microcontroller, MMIC, system ASIC and radar SoC modules; responsible for architecture, safety, thermal design, EMC and reliability. Each generation: higher integration, new semiconductor technology, lower cost, better radar performance.</p>
 
-            <p>Architected electronic modules including microcontrollers, MMIC radar ASICs, System ASICs, and radar SoCs with responsibility for hardware architecture, PCB design and layout, safety, thermal design, EMC compliance, and reliability.</p>
+            <p>Led international teams of 6–18 engineers. Technical interface to customers and suppliers, balancing their requirements against cost, safety and schedule.</p>
 
-      - position: Hardware Engineer Automotive Radar
+      - position: Hardware Engineer, Radar
         employment_type: Full-Time
         location: Leonberg, Germany
         start_date: Oct 2017
         end_date: Dec 2018
         description: >
-            <p>Designed, validated, and tested electronic modules for automotive radar sensors deployed globally. Collaborated with customers and suppliers to develop solutions balancing cost, safety, reliability, and manufacturability for high-volume production.</p>
+            <p>Designed, validated and tested electronic modules for the Gen5 radar platform, with customers and suppliers, for high-volume production.</p>
 
-            <p>Led cross-functional EMC compliance taskforce (10-15 members, 6 months) during pre-release validation crisis. Coordinated technical investigation across hardware, software, and integration teams, implemented corrective design changes, and secured regulatory compliance. Crisis management and technical leadership led to promotion to Technical Project Lead in 2019.</p>
+            <p>Led a 10–15-person cross-functional EMC taskforce that unblocked the product release within 6 months; promoted to technical project lead.</p>
 
-
-
-    - company_name: Grupo de Tratamiento de Imagenes (GTI) at Universidad Politécnica de Madrid
-      logo: gti_logo.jpg
-      positions:
-      - position: Collaborating Researcher
-        employment_type: false
-        location: Madrid, Spain
-        start_date: Mar 2025
-        end_date: Sep 2025
-        description: >
-          <p>Research collaboration on Free Viewpoint Video (FVV) Live system for European project 5G Records, applying deep learning to enhance multi-view 3D reconstruction and depth estimation for real-time novel view synthesis.</p>
-
-          <p>Investigating metric-scale geometry estimators (VGGT and MoGe-2) and generative models (diffusion, flow matching) for depth estimation, focusing on production-ready solutions balancing reconstruction quality with real-time latency constraints.</p>
-
-
-    - company_name: Universidad Nacional de Educación a Distancia (UNED)
-      logo: uned_logo.jpeg
-      positions:
-      - position: Lecturer (External) - Neuronal Networks in Industrial Control Systems
-        employment_type: false
-        location: Madrid, Spain
-        start_date: Sep 2022
-        end_date: Present
-        description: >
-          <p>Lecturer for Master's-level neural networks course in industrial control systems (20-30 students per semester). Develop learning materials, provide technical mentorship, and conduct tutoring sessions on deep learning theory and practical implementation.</p>
-
-
-    - company_name: Volograms
-      logo: volograms_logo.jpeg
-      positions:
-      - position: Collaborating Researcher Deep Learning
-        employment_type: Freelancer
-        location: Dublin, Ireland
-        start_date: Nov 2020
-        end_date: Present
-        description: >
-          <p>Multi-year research collaboration (starting with Master's thesis) on deep learning techniques for volumetric video generation and 3D reconstruction in AR/VR applications. Developed novel application of diffusion models for monocular depth estimation, resulting in IEEE Access publication (RGB-D-Fusion, 2023).</p>
-
-          <p>Explored GAN-based domain adaptation (VoloGAN, Master's thesis 2021) to bridge quality gap between photogrammetry and mobile LiDAR depth data. Research contributed to production pipeline for single-view 3D reconstruction.</p>
-
-
-    - company_name: Bitifeye Digital Test Solutions GmbH
+    - company_name: BitifEye Digital Test Solutions GmbH
       logo: bitifeye_logo.png
       positions:
-      - position: Software and Hardware Engineer
+      - position: Software & Hardware Engineer
         employment_type: Full-Time
         location: Böblingen, Germany
         start_date: Oct 2016
         end_date: Oct 2017
         description: >
-            <p>Designed FPGA-based test instrumentation (VHDL/Verilog) for high-speed digital standards including Dynamic Sequencing Generator and Analyzer (DSGA) for automated high-speed receiver testing. Developed modular high-bandwidth switching systems (up to 26.5 GHz, 8:1 configuration) and automated pre-compliance test frameworks for MIPI M-PHY and D-PHY standards.</p>
+            <p>Physical layer and protocols of high-speed digital interfaces (MIPI M-PHY, D-PHY, CSI-2, DSI-2, I3C): signal integrity, timing and protocol behavior under stress.</p>
 
-            <p>Contributed to MIPI Alliance as member of physical layer and I3C working groups, participating in Face-to-Face meetings and interoperability plug sessions, contributing to official specifications.</p>
+            <p>Co-designed an FPGA-based (VHDL) sequence generator and analyzer for automated MIPI receiver testing, with C++ firmware for instrument control. Co-developed a modular 26.5 GHz 8:1 switching system and automated MIPI pre-compliance tests. Contributed to MIPI Alliance specifications in face-to-face meetings and interoperability plug-fests.</p>
 
       - position: Corporate Student Electrical Engineering
         employment_type: Full-Time
@@ -111,9 +67,45 @@ professional_experience:
         start_date: Oct 2013
         end_date: Oct 2016
         description: >
-            <p>Dual study program combining Bachelor's degree coursework (DHBW Horb) with professional engineering work in high-speed digital test and measurement.</p>
+            <p>Dual study program: Bachelor's degree at DHBW Horb combined with engineering work in high-speed digital test and measurement.</p>
 
-            <p>Designed and validated electronic circuits. Developed C# test automation software using SCPI protocol for remote control of test instrumentation (oscilloscopes, network analyzers, signal generators) for high-speed digital receiver characterization and cable testing.</p>
+            <p>Designed and validated electronic circuits. Wrote C# test automation (SCPI) to control oscilloscopes, network analyzers and signal generators for high-speed receiver characterization and cable testing.</p>
+
+research_and_teaching:
+    - company_name: Volograms
+      logo: volograms_logo.jpeg
+      positions:
+      - position: Collaborating Researcher, 4D Reconstruction
+        employment_type: false
+        location: Dublin, Ireland (remote)
+        start_date: Nov 2020
+        end_date: Present
+        description: >
+          <p>Multi-view 4D reconstruction of humans with Gaussian splatting from calibrated camera rigs (pinhole, fisheye, rolling shutter), with COLMAP, OpenCV and Open3D.</p>
+
+          <p>Earlier: diffusion-based depth estimation (RGB-D-Fusion), adopted in Volograms' production pipeline; domain adaptation for mobile-LiDAR depth (VoloGAN, Master's thesis).</p>
+
+    - company_name: Grupo de Tratamiento de Imágenes (GTI), Universidad Politécnica de Madrid
+      logo: gti_logo.jpg
+      positions:
+      - position: Collaborating Researcher, Free-Viewpoint Video
+        employment_type: false
+        location: Madrid, Spain (remote)
+        start_date: Mar 2025
+        end_date: Sep 2025
+        description: >
+          <p>Metric geometry (MoGe-2, VGGT) and flow-matching depth for a real-time multi-view free-viewpoint video system (EU project 5G-Records).</p>
+
+    - company_name: Universidad Nacional de Educación a Distancia (UNED)
+      logo: uned_logo.jpeg
+      positions:
+      - position: External Lecturer, Neural Networks in Industrial Control
+        employment_type: false
+        location: Madrid, Spain (remote)
+        start_date: Sep 2022
+        end_date: Present
+        description: >
+          <p>Master's course, 20–30 students per semester: course material, tutoring and mentoring on deep learning theory and practice.</p>
 
 education:
     - university: Universidad Nacional de Educación a Distancia (UNED)
@@ -123,7 +115,7 @@ education:
       start_date: Oct 2021
       end_date: 2027
       description: >
-        <p>PhD research in multi-modal generative deep learning for 3D reconstruction. Focus on diffusion models, flow matching, and state space models for depth estimation in AR/VR applications.</p>
+        <p>4D reconstruction with neural rendering, flow matching and diffusion. Current work: CUDA rasterization of Gaussians through distorted lenses.</p>
 
         <p>Expected completion: 2027</p>
       grade: false
@@ -137,8 +129,8 @@ education:
       start_date: Oct 2019
       end_date: Jun 2021
       description: >
-        Earned multiple distinctions (3 Matricular de Honor),
-        Subjects included: microprocessors, wireless communications, satellite and mobile communications.
+        Three Matrículas de Honor (highest distinction), including the Master's thesis.
+        Subjects included microprocessors, wireless communications, satellite and mobile communications.
       grade: 9.4 (German equivalent 1.0)
       thesis: Adversarial Domain Adaptation of Synthetic 3D Data to Train a Volumetric Video Generator Model
       logo: uned_logo.jpeg
@@ -159,17 +151,15 @@ volunteering:
     - company_name: IEEE Eta Kappa Nu - Chapter Nu Alpha
       logo: hkn_logo.jpeg
       positions:
-      - position: President (formerly Corresponding Secretary)
+      - position: President
         employment_type: Volunteer
         location: Madrid, Spain
         start_date: Jan 2022
         end_date: Dec 2025
         description: >
-            <p>Lead Spain's first IEEE-HKN chapter through 3-year presidential cycle (President-Elect 2023, President 2024, Past President/Consultant 2025). Grew membership from 90 to 110+ members. Chapter earned 3 Key Chapter awards and 1 Outstanding Chapter distinction among 260 global IEEE-HKN chapters.</p>
+            <p>Led Spain's first IEEE-HKN chapter through the three-year presidential cycle (President-Elect 2023, President 2024, Past President 2025), after serving as Corresponding Secretary (2022). Membership grew from 90 to 110+; the chapter earned 3 Key Chapter awards and 1 Outstanding Chapter award among 260 chapters worldwide.</p>
 
-            <p>Launched strategic initiatives: established GitHub organization and YouTube channel for knowledge sharing, organized inaugural HKN-Talks series featuring expert presentations from academia and industry. All leadership activities conducted in Spanish.</p>
-
-            <p>Roles: Corresponding Secretary (2022), President-Elect/President/Past President (2023-present).</p>
+            <p>Started the chapter's GitHub organization, YouTube channel and the HKN Talks series with speakers from academia and industry. All chapter work in Spanish.</p>
 
 language_skills:
     - language: German
@@ -234,37 +224,14 @@ organizations_and_societies:
 
 
 skills:
-    - category_name: AI & Machine Learning
-      skills:
-      - skill: Multi-Modal Fusion
-      - skill: Foundation Models
-      - skill: Deep Learning
-      - skill: Computer Vision
-      - skill: Generative Neural Networks
-      - skill: 3D Reconstruction
-      - skill: Transformer Architectures
-      - skill: Diffusion Models
-      - skill: Flow Matching
-      - skill: State Space Models
-      - skill: Generative Adversarial Networks (GANs)
-      - skill: Variational Autoencoders (VAEs)
-      - skill: Object Detection
-    - category_name: Hardware & Systems
-      skills:
-      - skill: LiDAR
-      - skill: Radar Sensors
-      - skill: Embedded Systems
-      - skill: High Speed Digital
-      - skill: Advanced Driver-Assistance Systems (ADAS)
-      - skill: Parallel Computing
-    - category_name: Leadership & Domain
-      skills:
-      - skill: Technical Leadership
-      - skill: Cross-Functional Team Management
-      - skill: Crisis Management
-      - skill: Production System Deployment
-
-
+    - category_name: Multi-Sensor Expertise
+      description: "Camera, LiDAR and radar: measurement principles, capabilities and error sources. Background in radar hardware design."
+    - category_name: 3D Perception & Geometry
+      description: Calibration, camera models, point cloud processing and registration, 3D tracking (Kalman filter), multi-sensor fusion, 3D/4D reconstruction. Classical and learning-based methods.
+    - category_name: Deep Learning
+      description: 2D/3D detection and segmentation, depth and geometry estimation, foundation and open-vocabulary models, transformers, state space models, diffusion and flow matching, neural rendering, Gaussian splatting.
+    - category_name: Performance Engineering
+      description: "Profiling-driven, from kernel to cluster: CUDA kernels, model deployment and optimization (TensorRT), data-oriented design, parallel and asynchronous pipelines, scheduling and I/O on shared GPU/CPU clusters."
 
 programming:
     - name: C++
@@ -275,58 +242,45 @@ programming:
       used_professionally: true
       logo: programming_python.png
 
-    - name: PyTorch
-      used_professionally: true
-      logo: programming_pytorch.png
-
-    - name: Bash
-      used_professionally: true
-      logo: bash_logo.png
-
-    - name: rust
-      used_professionally: false
-      logo: programming_rust.png
-
-    - name: mojo
-      used_professionally: false
-      logo: programming_mojo.png
-
     - name: CUDA
       used_professionally: true
       logo: programming_cuda.jpg
+
+    - name: PyTorch
+      used_professionally: true
+      logo: programming_pytorch.png
 
     - name: Numba
       used_professionally: true
       logo: programming_numba.png
 
-    - name: Open3D
-      used_professionally: true
-      logo: programming_open3d.png
-
-    - name: NetworkX
-      used_professionally: true
-      logo: programming_networkx.png
-
     - name: OpenCV
       used_professionally: true
       logo: programming_opencv.png
 
-    - name: Torch Lightning
+    - name: Open3D
       used_professionally: true
-      logo: programming_lightning.png
+      logo: programming_open3d.png
 
-    - name: TensorFlow
+    - name: Bash
       used_professionally: true
-      logo: programming_tensorflow.png
+      logo: bash_logo.png
 
-    - name: Docker
+    - name: TensorRT
       used_professionally: true
-      logo: docker_logo.png
+      logo: false
 
-    - name: VHDL
+    - name: COLMAP
       used_professionally: true
-      logo: programming_v.png
+      logo: false
 
+    - name: Eigen
+      used_professionally: true
+      logo: false
+
+    - name: PCL
+      used_professionally: true
+      logo: false
 
 certificates:
     - title: Anthropic Courses

@@ -1,18 +1,17 @@
 ---
 title: SambaMixer - State of Health Prediction of Li-ion Batteries using Mamba State Space Models
-order: 8
+order: 7
 image: samba_mixer_architecture.png
 hidden: false
 ---
 The state of health (SOH) of a Li-ion battery is determined by complex interactions among its internal components and external factors. Approaches leveraging deep learning architectures have been proposed to predict the SOH using convolutional networks, recurrent networks, and transformers. Recently, Mamba selective state space models have emerged as a new sequence model that combines fast parallel training with data efficiency and fast sampling. In this paper, we propose SambaMixer, a Mamba-based model for predicting the SOH of Li-ion batteries using multivariate time signals measured during the battery’s discharge cycle. Our model is designed to handle analog signals with irregular sampling rates and recuperation effects of Li-ion batteries. We introduce a novel anchor-based resampling method as an augmentation technique. Additionally, we improve performance and learn recuperation effects by conditioning the prediction on the sample time and cycle time difference using positional encodings. We evaluate our model on the NASA battery discharge dataset, reporting MAE, RMSE, and MAPE. Our model outperforms previous methods based on CNNs and recurrent networks, reducing MAE by 52%, RMSE by 43%, and MAPE by 7%.
 
 **Authors:** <br>
-[Sascha Kirch](https://sascha-kirch.github.io/), [José Ignacio Olalde-Verano](https://orcid.org/0000-0001-8058-156X) , [Sergio Martín](https://orcid.org/0000-0002-4118-0234) & [Clara Pérez-Molina](https://orcid.org/0000-0001-8260-4155)
+[José Ignacio Olalde-Verano](https://orcid.org/0000-0001-8058-156X)\*, [Sascha Kirch](https://sascha-kirch.github.io/)\*, [Clara Pérez-Molina](https://orcid.org/0000-0001-8260-4155) & [Sergio Martín](https://orcid.org/0000-0002-4118-0234) <br>
+\* equal contribution
 
-[![](https://img.shields.io/badge/IEEE_Access-doi:10.1109/ACCESS.2024.3524321-blue)](https://ieeexplore.ieee.org/document/10818656) [![arXiv](https://img.shields.io/badge/arXiv-2411.00233-b31b1b.svg)](https://arxiv.org/abs/2411.00233) 
-
-[<a href="https://github.com/sascha-kirch/samba-mixer" target="_blank">`Code`</a>]
-[[`BibTex`](#black_nib-citation)]
+[Paper](https://ieeexplore.ieee.org/document/10818656) [arXiv](https://arxiv.org/abs/2411.00233) [Code](https://github.com/sascha-kirch/samba-mixer) [BibTeX](#black_nib-citation)
+{: .pub-links}
 
 ## Contribution
 

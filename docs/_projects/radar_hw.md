@@ -1,6 +1,6 @@
 ---
 title: Automotive Radar Electronics
-order: 3
+order: 10
 image: radar_sensor.jpg
 hidden: false
 ---

@@ -17,7 +17,7 @@
       link: https://arxiv.org/abs/2611.34223
     - tag: Project Page
       link: https://sascha-kirch.github.io/anycam4d/
-    - tag: GitHub
+    - tag: Code
       link: https://github.com/sascha-kirch/anycam4d
     - tag: Dataset
       link: https://huggingface.co/datasets/sascha-kirch/dynopsis
@@ -36,14 +36,14 @@
   year: 2024
   journal: "IEEE Access"
   tags:
-    - tag: IEEE ACCESS
+    - tag: Paper
       link: https://ieeexplore.ieee.org/document/10818656
     - tag: arXiv
       link: https://arxiv.org/abs/2411.00233
-    - tag: GitHub
+    - tag: Code
       link: https://github.com/sascha-kirch/samba-mixer
   description: >
-    First application of Mamba state space models to battery health prediction, demonstrating superior performance over traditional LSTM approaches for time-series forecasting in energy systems.
+    First Mamba state space model for Li-ion battery state-of-health prediction. Equal contribution of the first two authors; corresponding author.
 - title: "RGB-D-Fusion: Image Conditioned Depth Diffusion of Humanoid Subjects"
   authors:
     - name: Sascha Kirch
@@ -54,21 +54,21 @@
       orcid: 0000-0002-5409-1521
     - name: Rafael Pagés
       orcid: 0000-0002-5691-9580
-    - name: Clara Pérez-Molina
-      orcid: 0000-0001-8260-4155
     - name: Sergio Martín
       orcid: 0000-0002-4118-0234
+    - name: Clara Pérez-Molina
+      orcid: 0000-0001-8260-4155
   year: 2023
   journal: "IEEE Access"
   tags:
-    - tag: IEEE ACCESS
+    - tag: Paper
       link: https://ieeexplore.ieee.org/document/10239167
     - tag: arXiv
       link: https://arxiv.org/abs/2307.15988
-    - tag: GitHub
+    - tag: Code
       link: https://github.com/sascha-kirch/rgb-d-fusion
   description: >
-    Novel application of diffusion models to depth estimation for volumetric video generation, developed through research collaboration with Volograms for AR/VR applications. Techniques integrated into production pipeline for single-view 3D reconstruction of human subjects.
+    First diffusion model for monocular depth estimation and depth super-resolution of humans. Developed with Volograms and used in their production pipeline for single-view 3D reconstruction.
 - title: "VoloGAN: Adversarial Domain Adaptation for Synthetic Depth Data"
   authors:
     - name: Sascha Kirch
@@ -84,7 +84,7 @@
   tags:
     - tag: arXiv
       link: https://arxiv.org/abs/2207.09204
-    - tag: GitHub
+    - tag: Code
       link: https://github.com/sascha-kirch/VoloGAN
   description: >
-    Master's thesis work exploring GAN-based domain adaptation to bridge quality gap between high-fidelity depth maps from photogrammetry and lower-quality depth maps from mobile phone LiDAR sensors for volumetric video models.
+    Master's thesis. Makes synthetic depth look like mobile-LiDAR depth to train volumetric-video models, using GAN-based domain adaptation.
