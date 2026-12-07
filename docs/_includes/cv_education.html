@@ -1,41 +1,22 @@
-<div class="columns is-full is-multiline">
-	{% for item in site.data.cv.education %}
-	<div class="column is-full">
-		<div class="box">
-			<!-- First line with university icon and name -->
-			<div class="columns is-full is-mobile is-vcentered">
-				<div class="column is-narrow has-text-centered">
-					<figure class="image is-48x48 is-centered is-inline-block mx-0">
-						<img class="is-rounded" src="{{site.baseurl}}/assets/images/{{item.logo}}">
-					</figure>
-				</div>
-				<div class="column">
-					<div class="columns is-full is-multiline">
-						<div class="column pb-0 pt-0">
-							<div><em><b>{{item.degree}}, {{item.specialization}}</b></em></div>
-							<div>{{item.university}}, {{item.location}}</div>
-						</div>
-						<div class="column is-narrow pt-0 pb-0">
-							<b>{{item.start_date}} - {{item.end_date}}</b>
-						</div>
-					</div>
-				</div>
-			</div>
-			<!-- Second line remaining info with data aside -->
-			<div class="columns is-full is-mobile">
-				<div class="column">
-					{% if item.description != false %}
-					<div>{{item.description}}</div>
-					{% endif %}
-					{% if item.grade != false %}
-					<div><b>Grade:</b> {{item.grade}}</div>
-					{% endif %}
-					{% if item.thesis != false %}
-					<div><b>Thesis:</b> {{item.thesis}}</div>
-					{% endif %}
-				</div>
-			</div>
+{% for item in site.data.cv.education %}
+<div class="cv-org">
+	<div class="cv-org-head">
+		<figure class="image is-40x40">
+			<img class="is-rounded" src="{{site.baseurl}}/assets/images/{{item.logo}}" alt="">
+		</figure>
+		<span class="cv-org-name">{{item.university}}</span>
+	</div>
+	<div class="cv-role">
+		<div class="cv-role-head">
+			<span class="cv-role-title">{{item.degree}}, {{item.specialization}}</span>
+			<span class="cv-role-dates">{{item.start_date}} – {{item.end_date}}</span>
+		</div>
+		<div class="cv-role-meta">{{item.location}}</div>
+		<div class="cv-role-body">
+			{% if item.description != false %}<div>{{item.description}}</div>{% endif %}
+			{% if item.grade != false %}<div><span class="cv-label">Grade</span> {{item.grade}}</div>{% endif %}
+			{% if item.thesis != false %}<div><span class="cv-label">Thesis</span> {{item.thesis}}</div>{% endif %}
 		</div>
 	</div>
-	{% endfor %}
 </div>
+{% endfor %}

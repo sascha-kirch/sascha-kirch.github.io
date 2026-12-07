@@ -1,0 +1,16 @@
+# Newest first. date: free text shown as-is. link optional.
+- date: Nov 2026
+  text: "New preprint: AnyCam4D, ray-based 4D Gaussian rendering for arbitrary camera models (fisheye, rolling shutter, depth of field)."
+  link: https://sascha-kirch.github.io/anycam4d/
+- date: Apr 2026
+  text: "Making SAM3 8x Faster: what profiling a foundation model for production actually showed."
+  link: https://medium.com/ai-advances/we-made-sam3-8x-faster-for-production-heres-what-the-profiler-actually-showed-b3b05f7472cb?sk=7b98ffc090f6ce4951a168c5d2d86b8f
+- date: Mar 2026
+  text: "Five-part series: building a 3D Gaussian splatting renderer, from a slow Python reference down to the CUDA kernel."
+  link: https://medium.com/ai-advances/i-built-the-slowest-3d-gaussian-splatting-renderer-on-purpose-a8170b90d9b4?sk=0a2c1a32a01f0cfb3c9050f7c045483f
+- date: Feb 2026
+  text: Elevated to IEEE Senior Member.
+  link: false
+- date: Dec 2025
+  text: Completed the presidential cycle of IEEE-HKN Nu Alpha (President 2024); chapter grew from 90 to 110+ members.
+  link: false

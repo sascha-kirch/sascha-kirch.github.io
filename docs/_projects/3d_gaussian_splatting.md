@@ -3,6 +3,7 @@ title: 3D Gaussian Splatting
 order: 5
 image: 3d_splats.png
 hidden: true
+published: false
 ---
 This project is ment to showcase some sublementary materials for <a href="https://medium.com/@SaschaKirch/turn-yourself-into-a-3d-gaussian-splat-3a2bc59a770f" target="_blank">my blog post on 3D Gaussian Splatting</a>.
 

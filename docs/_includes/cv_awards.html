@@ -1,11 +1,11 @@
-<div class="columns is-multiline">
+<ul class="flat-list">
 	{% for item in site.data.cv.awards %}
-	<div class="column is-half">
-		<div class="box">
-			<div><b>{{item.award}}</b></div>
-			<div>{{item.initiater}}</div>
-			<div><small>{{item.date}}</small></div>
+	<li class="flat-row">
+		<div class="flat-main">
+			<span class="flat-title">{{ item.award }}</span>
+			<span class="flat-meta">{{ item.initiater }}</span>
 		</div>
-	</div>
+		<span class="flat-date">{{ item.date }}</span>
+	</li>
 	{% endfor %}
-</div>
+</ul>

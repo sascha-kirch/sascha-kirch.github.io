@@ -1,57 +1,61 @@
 ---
-layout: page
+layout: default
 title: Sascha Kirch
 ---
 
 <div class="landing-page">
-	<div class="columns is-vcentered mb-6">
-		<div class="column is-narrow">
-			<figure class="image" style="width: 140px; height: 140px;">
-				<img class="is-rounded" src="{{site.baseurl}}/assets/images/profile_image.png">
-			</figure>
-		</div>
+	<div class="columns is-vcentered landing-hero">
 		<div class="column">
-			<h1 class="title is-3 mb-5">Sascha Kirch</h1>
-			<p class="subtitle is-5 mb-4 has-text-weight-normal has-text-grey-dark">Deep Learning Engineer | Generative AI & Multi-Sensor Perception | Production Optimization</p>
-			<p class="has-text-grey">
-				Translating cutting-edge AI research into production-grade systems. Expert in generative AI, foundation models, and multi-sensor perception, with hardware-to-AI background enabling deep systems understanding for performance optimization.
+			<div class="landing-name">
+				<img class="landing-avatar is-hidden-tablet" src="{{site.baseurl}}/assets/images/avatar_128.png" alt="">
+				<h1 class="title is-3 mb-3">Sascha Kirch</h1>
+			</div>
+			<p class="subtitle is-5 mb-4 has-text-weight-normal has-text-grey-dark">Multi-Sensor Perception Engineer | 3D Geometry, Deep Learning, Performance Engineering</p>
+			<p>
+				I take perception research to production. 13+ years across electronics, sensor hardware, software and AI let me see a perception system as a whole, from sensor physics to the deployed model, and design for its real constraints.
 			</p>
+			<p class="landing-creds mt-3">Expert at Bosch · PhD candidate, 4D reconstruction (2027) · IEEE Senior Member</p>
+		</div>
+		<div class="column is-narrow is-hidden-mobile">
+			<figure class="image landing-portrait">
+				<img class="is-rounded" src="{{site.baseurl}}/assets/images/profile_image.png" alt="Sascha Kirch">
+			</figure>
 		</div>
 	</div>
 
 	<hr class="landing-divider">
 
-	<div class="content mb-5">
-		<h2 class="title is-5 mb-4">Technical Focus</h2>
-		<div class="columns is-multiline">
+	<div class="content mb-0">
+		<h2 class="title is-5 mb-4">What I Do</h2>
+		<div class="columns is-multiline mb-0">
 			<div class="column is-half">
 				<div class="expertise-area">
-					<p class="has-text-weight-semibold">3D Reconstruction & Spatial Computing</p>
-					<p class="is-size-7 has-text-grey">Depth estimation, 3D Gaussian splatting, volumetric video, novel view synthesis</p>
+					<p class="has-text-weight-semibold mb-1">Multi-Sensor Perception</p>
+					<p class="has-text-grey">Camera, LiDAR and radar, from sensor physics to fused 3D output.</p>
 				</div>
 			</div>
 			<div class="column is-half">
 				<div class="expertise-area">
-					<p class="has-text-weight-semibold">Multi-Modal Perception & Sensor Fusion</p>
-					<p class="is-size-7 has-text-grey">Real-time systems processing camera, LiDAR, radar for autonomous driving</p>
+					<p class="has-text-weight-semibold mb-1">Research to Production</p>
+					<p class="has-text-grey">From the paper to a prototype to a system that runs in production.</p>
 				</div>
 			</div>
 			<div class="column is-half">
 				<div class="expertise-area">
-					<p class="has-text-weight-semibold">Generative Models</p>
-					<p class="is-size-7 has-text-grey">Diffusion models, flow matching, state space architectures (Mamba), GANs</p>
+					<p class="has-text-weight-semibold mb-1">Performance Engineering</p>
+					<p class="has-text-grey">Kernel to cluster. 10–15x faster ground-truth pipeline.</p>
 				</div>
 			</div>
 			<div class="column is-half">
 				<div class="expertise-area">
-					<p class="has-text-weight-semibold">Production AI Systems</p>
-					<p class="is-size-7 has-text-grey">Research to deployment—profiling, quantization, optimization for real-time constraints</p>
+					<p class="has-text-weight-semibold mb-1">Research</p>
+					<p class="has-text-grey">4D Gaussian splatting through any camera model; diffusion and flow matching for depth.</p>
 				</div>
 			</div>
 		</div>
 	</div>
 
-	<div class="landing-nav mb-5">
+	<div class="landing-nav mt-3 mb-5">
 		<a href="/projects.html" class="landing-link">
 			<span class="icon is-small"><i class="fas fa-arrow-right"></i></span>
 			<span>View Projects</span>
@@ -70,13 +74,17 @@ title: Sascha Kirch
 		</a>
 	</div>
 
-	<hr class="landing-divider mt-4 mb-3">
+	<hr class="landing-divider mt-4 mb-4">
 
-	<figure class="image is-16by9 viz-container">
-	{% if site.mode == 'dark' %}
-	<iframe class="has-ratio" src="https://blocks.glass/embed/3477?dropshadow=0" dropshadow="0" frameborder="0" height="100%" width="100%" allow="autoplay; encrypted-media; xr-spatial-tracking; accelerometer; gyroscope; magnetometer" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" execution-while-out-of-viewport="true" execution-while-not-rendered="true"></iframe>
-	{% else %}
-	<iframe class="has-ratio" src="https://blocks.glass/embed/2181?dropshadow=0" dropshadow="0" frameborder="0" height="100%" width="100%" allow="autoplay; encrypted-media; xr-spatial-tracking; accelerometer; gyroscope; magnetometer" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" execution-while-out-of-viewport="true" execution-while-not-rendered="true"></iframe>
-	{% endif %}
-	</figure>
+	<div class="content news">
+		<h2 class="title is-5 mb-4">News</h2>
+		<ul class="news-list">
+			{% for item in site.data.news limit: 4 %}
+			<li>
+				<span class="news-date">{{ item.date }}</span>
+				<span class="news-text">{% if item.link %}<a href="{{ item.link }}">{{ item.text }}</a>{% else %}{{ item.text }}{% endif %}</span>
+			</li>
+			{% endfor %}
+		</ul>
+	</div>
 </div>

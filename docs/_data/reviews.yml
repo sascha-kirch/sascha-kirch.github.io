@@ -1,7 +1,5 @@
 - journal: "Scientific Reports"
-  issn:
-    id: 2045-2322
-    link: https://portal.issn.org/resource/ISSN/2045-2322
+  url: https://www.nature.com/srep/
   reviews:
     - date: 2026
       certificate:
@@ -13,9 +11,7 @@
         link: https://publons.com/wos-op/review/author/eDRaaAaw/
 
 - journal: "IEEE Transactions on Neural Networks and Learning Systems"
-  issn:
-    id: 2162-2388
-    link: https://portal.issn.org/resource/ISSN/2162-2388
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385
   reviews:
     - date: 2026
       certificate:
@@ -27,19 +23,15 @@
         link: https://publons.com/wos-op/review/author/SeUdYaM4/
 
 - journal: "Signal, Image and Video Processing"
-  issn:
-    id: 1863-1711
-    link: https://portal.issn.org/resource/ISSN/1863-1711
+  url: https://link.springer.com/journal/11760
   reviews:
     - date: 2026
       certificate:
         id: 6rv65OX8
         link: https://publons.com/wos-op/review/author/6rv65OX8/
 
-- journal: "Journal of King Saud University. Computer and information sciences"
-  issn:
-    id: 2213-1248
-    link: https://portal.issn.org/resource/ISSN/2213-1248
+- journal: "Journal of King Saud University – Computer and Information Sciences"
+  url: https://www.sciencedirect.com/journal/journal-of-king-saud-university-computer-and-information-sciences
   reviews:
     - date: 2026
       certificate:

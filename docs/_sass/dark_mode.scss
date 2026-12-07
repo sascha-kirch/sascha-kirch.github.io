@@ -403,3 +403,6 @@ body.cv-page .hero-body > .container.is-max-desktop { max-width: 960px; }
 	}
 
 }
+
+// Keep round avatars/logos round when the source image is not square
+.image img.is-rounded { object-fit: cover; }

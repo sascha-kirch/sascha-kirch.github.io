@@ -1,6 +1,6 @@
 ---
 title: Dynamic Sequencing Generator and Analyzer (DSGA) and Automated High-Bandwidth Switch System
-order: 1
+order: 5
 image: bitifeye_switch_dsga.png
 hidden: false
 ---

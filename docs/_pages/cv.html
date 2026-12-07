@@ -13,9 +13,10 @@ nav_id: nav_cv
 			<ul class="menu-list" id="cv-jump-list">
 				<li><a href="#skills">Skills</a></li>
 				<li><a href="#professional_experience">Professional Experience</a></li>
+				<li><a href="#research_teaching">Research & Teaching</a></li>
 				<li><a href="#education">Education</a></li>
 				<li><a href="#volunteering">Volunteering</a></li>
-				<li><a href="#programming_framework">Programming & Frameworks</a></li>
+				<li><a href="#programming_framework">Tools & Frameworks</a></li>
 				<li><a href="#awards">Awards</a></li>
 				<li><a href="#organizations">Organizations & Societies</a></li>
 				<li><a href="#language_skills">Language Skills</a></li>
@@ -25,7 +26,7 @@ nav_id: nav_cv
 	</aside>
 
 	<!-- Mobile floating Bulma dropdown navigation -->
-	<div class="cv-mobile-float is-hidden-desktop" id="cv-mobile-float">
+	<div class="cv-mobile-float" id="cv-mobile-float">
 		<nav class="navbar is-transparent is-paddingless" role="navigation" aria-label="Section navigation">
 			<div class="navbar-brand">
 				<a class="navbar-item cv-mobile-current" id="cv-mobile-current" aria-haspopup="true"
@@ -47,14 +48,11 @@ nav_id: nav_cv
 	</div>
 
 	<div class="cv-main-content" id="cv-main">
-		<p>Deep learning expert bridging cutting-edge AI research with production systems, specializing in computer
-			vision, generative models, and multi-sensor perception. Transitioned from hardware engineering to architect
-			and develop autonomous driving perception systems processing 1-2 GB/sec of sensor data, while maintaining
-			active research collaborations resulting in peer-reviewed publications on depth estimation and 3D
-			reconstruction. Hands-on technical expertise spans the full spectrum of deep learning—from classical
-			computer vision and object detection to foundation models (SAM2, GroundingDINO, InternImage), generative AI,
-			spatial computing, and vision-language models—with proven ability to optimize inference speed and prediction
-			performance across production pipelines.
+		<p>Perception engineer who takes research to production. 13+ years across electronics, sensor hardware,
+			software and AI let me look at a perception system as a whole, from sensor physics to the deployed model.
+			I design for the full set of constraints: latency and compute, but also cost, schedule, team and customer
+			needs. Published researcher (PhD in 4D reconstruction and neural rendering, expected 2027), IEEE Senior
+			Member, and volunteer President of IEEE-HKN Nu Alpha (2024).
 		</p>
 		<h2 class="title" id="skills">Skills</h2>
 		{% include cv_skills.html icon-size="lg" %}
@@ -62,13 +60,17 @@ nav_id: nav_cv
 		<h2 class="title" id="professional_experience">Professional Experience</h2>
 		{% include cv_experience.html icon-size="lg" %}
 
+		<h2 class="title" id="research_teaching">Research & Teaching</h2>
+		<p>Publications and peer reviews are listed under <a href="{{site.baseurl}}/academia.html">Academia</a>.</p>
+		{% include cv_experience.html entries=site.data.cv.research_and_teaching icon-size="lg" %}
+
 		<h2 class="title" id="education">Education</h2>
 		{% include cv_education.html icon-size="lg" %}
 
 		<h2 class="title" id="volunteering">Volunteering</h2>
 		{% include cv_volunteering.html icon-size="lg" %}
 
-		<h2 class="title" id="programming_framework">Programming/Scripting Languages and ML Frameworks</h2>
+		<h2 class="title" id="programming_framework">Tools & Frameworks</h2>
 		{% include cv_programming.html icon-size="lg" %}
 
 		<h2 class="title" id="awards">Awards</h2>

@@ -1,25 +1,8 @@
-<div class="columns is-mobile is-variable is-1 is-multiline">
+<div class="tool-chips">
 	{% for item in site.data.cv.programming %}
-	<div class="column is-narrow pt-1 pb-1">
-		<div class="box pt-2 pb-2">
-			<div class="columns is-vcentered is-mobile">
-				{% if item.logo %}
-				<div class="column is-narrow">
-					<figure class="image is-32x32 mx-0">
-						<img src="{{site.baseurl}}/assets/images/{{item.logo}}">
-					</figure>
-				</div>
-				{% endif %}
-				<div class="column">
-					<div><b>{{item.name}}</b></div>
-					{% if item.used_professionally %}
-						<span class="tag is-small is-success is-light">Professionaly</span>
-						{% else %}
-						<span class="tag is-small">Privatly</span>
-					{% endif %}
-				</div>
-			</div>
-		</div>
-	</div>
+	<span class="tool-chip">
+		{% if item.logo %}<img src="{{site.baseurl}}/assets/images/{{item.logo}}" alt="">{% endif %}
+		{{item.name}}
+	</span>
 	{% endfor %}
 </div>

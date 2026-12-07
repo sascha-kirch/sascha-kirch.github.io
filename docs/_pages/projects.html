@@ -3,20 +3,24 @@ layout: page
 title: Projects
 permalink: /projects
 nav_id: nav_projects
-image_width: is-one-third
-text_width: is-two-thirds
-view_mode: excerpt
 ---
-<div class="content">
-    {% assign items = site.projects | sort: 'order' | reverse %}
-    {% assign drawn_count = 0 %}
-    {% for item in items %}
-    {% if item.hidden %}
-    {% continue %}
-    {% endif %}
-    {% assign side = drawn_count | modulo: 2 %}
-    {% include left_right.html %}
-    {% assign drawn_count = drawn_count | plus: 1 %}
-    {% endfor %}
-
+<div class="columns is-multiline project-grid">
+	{% assign items = site.projects | sort: 'order' | reverse %}
+	{% for item in items %}
+	{% if item.hidden %}{% continue %}{% endif %}
+	<div class="column is-half">
+		<a class="project-link" href="{{ item.external_url | default: item.url }}">
+			<div class="box project-card project-tile">
+				<div class="project-thumb">
+					<img src="{{site.baseurl}}/assets/images/{{ item.image }}" alt="{{ item.title }}" loading="lazy">
+				</div>
+				<div class="project-body">
+					<h3>{{ item.title }}</h3>
+					<div class="clamped-excerpt lines-3 is-size-7">{{ item.excerpt | strip_html }}</div>
+					<div class="project-more"><em class="has-text-link">Read more</em></div>
+				</div>
+			</div>
+		</a>
+	</div>
+	{% endfor %}
 </div>

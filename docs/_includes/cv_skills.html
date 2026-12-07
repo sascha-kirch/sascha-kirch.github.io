@@ -1,10 +1,10 @@
-<div class="box">
-	{% for category in site.data.cv.skills %}
-	<p><b><big>{{category.category_name}}</big></b></p>
-	<div class="tags">
-		{% for item in category.skills %}
-		<span class="tag is-small">{{item.skill}}</span>
+<div class="cv-org">
+	<div class="columns is-multiline cv-skills">
+		{% for category in site.data.cv.skills %}
+		<div class="column is-half">
+			<div class="cv-role-title mb-1">{{category.category_name}}</div>
+			<p class="cv-skill-text">{{category.description}}</p>
+		</div>
 		{% endfor %}
 	</div>
-	{% endfor %}
 </div>

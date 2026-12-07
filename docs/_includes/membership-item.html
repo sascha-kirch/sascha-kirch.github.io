@@ -1,33 +1,11 @@
-<div class="column">
-	<article class="box membership-card">
-		<div class="membership-card-inner">
-			{% if item.logo %}
-			<div class="membership-logo">
-				<figure class="image is-64x64">
-					<img class="is-rounded" src="/assets/images/{{ item.logo }}" alt="{{ item.organization }} logo">
-				</figure>
-			</div>
-			{% endif %}
-			<div class="membership-content">
-				<p class="mb-2">
-					<strong class="is-size-6">{{ item.organization }}</strong>
-				</p>
-				<div class="tags mb-2">
-					{% if item.grade %}
-						<span class="tag is-success is-light">{{ item.grade }}{% if item.grade_year %} ({{ item.grade_year }}){% endif %}</span>
-					{% endif %}
-					{% if item.roles %}
-						{% for role in item.roles %}
-							<span class="tag is-info is-light">{{ role.role }}{% if role.year %} ({{ role.year }}){% endif %}</span>
-						{% endfor %}
-					{% endif %}
-				</div>
-				{% if item.member_since %}
-				<p class="is-size-7 has-text-grey-light">
-					Member since {{ item.member_since }}
-				</p>
-				{% endif %}
-			</div>
-		</div>
-	</article>
-</div>
+<li class="flat-row">
+	{% if item.logo %}<img class="flat-logo" src="/assets/images/{{ item.logo }}" alt="">{% endif %}
+	<div class="flat-main">
+		<span class="flat-title">{{ item.organization }}</span>
+		<span class="flat-meta">
+			{%- if item.grade -%}{{ item.grade }}{% if item.grade_year %} ({{ item.grade_year }}){% endif %}{%- endif -%}
+			{%- for role in item.roles %} · {{ role.role }}{% if role.year %} ({{ role.year }}){% endif %}{% endfor -%}
+		</span>
+	</div>
+	{% if item.member_since %}<span class="flat-date">since {{ item.member_since }}</span>{% endif %}
+</li>
